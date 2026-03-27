@@ -1,0 +1,85 @@
+/* Home Page */
+
+.home-page {
+    background-color: #f0f2f5;
+    min-height: 100vh;
+    padding-top: 76px;
+}
+
+.home-container {
+    max-width: 1200px;
+    padding: 20px;
+}
+
+.feed-section {
+    padding: 0 15px;
+}
+
+/* General Card Styling */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+    background-color: transparent;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.card-body {
+    padding: 16px;
+}
+
+/* Specific Component Adjustments */
+.list-group-item {
+    border: none;
+    background-color: transparent;
+    padding: 12px 0;
+}
+
+.list-group-item:not(:last-child) {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .feed-section {
+        padding: 0;
+    }
+
+    .home-container {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .home-page {
+        padding-top: 60px;
+    }
+
+    .home-container {
+        max-width: 100%;
+        padding: 5px;
+    }
+
+    .feed-section {
+        padding: 0;
+    }
+}
+
+/* Light Mode Color Scheme */
+:root {
+    --primary-color: #1877f2;
+    --secondary-color: #f0f2f5;
+    --text-primary: #333;
+    --text-secondary: #65676b;
+    --text-muted: #999;
+    --border-color: #e5e5e5;
+    --bg-light: #f9f9f9;
+}

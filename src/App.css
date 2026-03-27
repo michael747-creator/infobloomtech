@@ -1,38 +1,183 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f2f5;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
 }
 
-.App-link {
-  color: #61dafb;
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Bootstrap Customizations */
+.btn-primary {
+  background-color: #1877f2;
+  border-color: #1877f2;
+}
+
+.btn-primary:hover {
+  background-color: #0a66c2;
+  border-color: #0a66c2;
+}
+
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: #0a66c2 !important;
+  border-color: #0a66c2 !important;
+}
+
+.btn-outline-primary {
+  color: #1877f2;
+  border-color: #1877f2;
+}
+
+.btn-outline-primary:hover {
+  background-color: #1877f2;
+  border-color: #1877f2;
+}
+
+/* Alert Styling */
+.alert {
+  border: none;
+  border-radius: 8px;
+}
+
+.alert-danger {
+  background-color: #fee;
+  color: #c33;
+}
+
+.alert-success {
+  background-color: #efe;
+  color: #3c3;
+}
+
+.alert-warning {
+  background-color: #ffeaa7;
+  color: #fd7e14;
+}
+
+.alert-info {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+/* Utility Classes */
+.gap-2 {
+  gap: 0.5rem;
+}
+
+.gap-3 {
+  gap: 1rem;
+}
+
+.gap-4 {
+  gap: 1.5rem;
+}
+
+/* Text Utilities */
+.text-muted {
+  color: #999 !important;
+}
+
+.text-secondary {
+  color: #65676b !important;
+}
+
+/* Image Styling */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Link Styling */
+a {
+  color: #1877f2;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #0a66c2;
+  text-decoration: none;
+}
+
+/* Loading Spinner */
+.spinner-border {
+  color: #1877f2 !important;
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Z-index management */
+.sticky-top {
+  z-index: 1000;
+}
+
+/* Responsive Images */
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Form Styling */
+.form-control:focus {
+  border-color: #1877f2;
+  box-shadow: 0 0 0 0.2rem rgba(24, 119, 242, 0.25);
+}
+
+.form-select:focus {
+  border-color: #1877f2;
+  box-shadow: 0 0 0 0.2rem rgba(24, 119, 242, 0.25);
+}
+
+/* Transitions */
+* {
+  transition-property: background-color, color, border-color, box-shadow;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in-out;
+}
+
+button,
+a,
+input[type="button"],
+input[type="submit"] {
+  transition-property: background-color, color, border-color, box-shadow, transform;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
   }
 }

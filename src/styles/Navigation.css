@@ -1,0 +1,180 @@
+/* Navigation Bar */
+
+.navbar-custom {
+    background-color: #fff;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 0.75rem 0 !important;
+}
+
+.brand-logo {
+    min-width: auto;
+}
+
+.brand-logo a {
+    color: #1877f2 !important;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.brand-logo a:hover {
+    color: #0a66c2 !important;
+}
+
+.search-form {
+    flex-grow: 1;
+    max-width: 300px;
+    margin: 0 30px;
+}
+
+.search-icon {
+    background-color: #f0f2f5;
+    border: 1px solid #ccc;
+    color: #999;
+}
+
+.search-input {
+    background-color: #f0f2f5 !important;
+    border: 1px solid #ccc !important;
+    border-left: none !important;
+    border-radius: 20px !important;
+    padding: 8px 16px !important;
+    font-size: 0.9rem;
+}
+
+.search-input:focus {
+    background-color: #fff !important;
+    box-shadow: 0 0 0 3px rgba(24, 119, 242, 0.1);
+}
+
+.nav-link-custom {
+    color: rgb(65, 78, 89) !important;
+    text-decoration: none;
+    padding: 0.5rem 0.75rem !important;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    font-weight: 500;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    position: relative;
+}
+
+.nav-link-custom:hover {
+    background-color: #f0f2f5;
+    color: #1877f2 !important;
+}
+
+.nav-icon {
+    font-size: 1.3rem;
+}
+
+.divider-vertical {
+    width: 1px;
+    height: 30px;
+    background-color: #ccc;
+    margin: 0 0.5rem;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #f02849 !important;
+    border-radius: 50%;
+    min-width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: white;
+}
+
+.user-dropdown .dropdown-toggle::after {
+    display: none;
+}
+
+.user-avatar {
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+    cursor: pointer;
+}
+
+.user-avatar:hover {
+    border-color: #1877f2;
+}
+
+.user-toggle {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.user-toggle:focus,
+.user-toggle:active {
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.user-menu {
+    min-width: 300px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    margin-top: 10px;
+}
+
+.user-info {
+    padding: 12px 16px;
+    cursor: default;
+    background-color: #f9f9f9;
+}
+
+.user-menu .dropdown-item {
+    padding: 12px 16px;
+    color: #333;
+    transition: all 0.2s ease;
+    font-size: 0.95rem;
+}
+
+.user-menu .dropdown-item:hover {
+    background-color: #f0f2f5;
+    color: #1877f2;
+}
+
+.logout-btn {
+    color: #f02849 !important;
+}
+
+.logout-btn:hover {
+    background-color: #fee !important;
+    color: #c33 !important;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .search-form {
+        max-width: 200px;
+        margin: 0 15px;
+    }
+
+    .search-input {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .search-form {
+        display: none !important;
+    }
+
+    .nav-link-custom span:not(.nav-icon) {
+        display: none;
+    }
+
+    .navbar-custom {
+        padding: 0.5rem 0 !important;
+    }
+}
